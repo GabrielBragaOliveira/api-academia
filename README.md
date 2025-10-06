@@ -25,7 +25,7 @@ A aplicação permite o **cadastro e gerenciamento de alunos, planos, treinos, v
 ### 🧭 Passos para execução
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/seu-usuario/api-academia.git
+git clone https://github.com/GabrielBragaOliveira/api-academia.git
 
 # 2. Entrar na pasta do projeto
 cd api-academia
