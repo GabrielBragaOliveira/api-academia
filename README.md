@@ -191,8 +191,3 @@ POST /api/v1/pagamentos/criar
 
 ## 👨‍💻 Autor
 **Desenvolvido por Gabriel Braga Oliveira**  
-
----
-
-## 🧱 Licença
-Este projeto é de uso educacional e sem fins comerciais.
