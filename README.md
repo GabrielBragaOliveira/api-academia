@@ -178,14 +178,6 @@ POST /api/v1/pagamentos/criar
 - ❌ **Exclusão de treino:** Não é permitido excluir treinos vinculados a alunos.  
 - 📅 **Data de nascimento:** Deve ser anterior à data atual.  
 
----
-
-## 🖼️ Prints do Swagger
-
-### 📘 Exemplo da Documentação Swagger UI
-![Swagger Print 1](./docs/swagger1.png)
-![Swagger Print 2](./docs/swagger2.png)
-![Swagger Print 3](./docs/swagger3.png)
 
 ---
 
